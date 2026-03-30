@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Linking css -->
+    <link rel="stylesheet" href="css/media.css" />
+    <!-- Linking media -->
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Dev Type Quiz</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+
+    <div class="app">
+      <header class="header">
+        <div class="logo"><span>// </span>DEV_TYPE<span>.quiz</span></div>
+        <div class="progress-wrap" id="progress"></div>
+      </header>
+
+      <!-- INTRO -->
+      <section class="screen active" id="screen-intro">
+        <div class="intro-tag">// 01 — Developer Personality Quiz</div>
+        <h1 class="intro-title">
+          Siz qanday
+          <em>developer</em>
+          siz?
+        </h1>
+        <p class="intro-desc">
+          <strong>10 ta savol.</strong> JS, CSS va coding mindset bo'yicha.
+          Natijada o'zingizning developer tipingizni bilib olasiz.<br /><br />
+          To'g'ri yoki noto'g'ri javob yo'q — faqat
+          <strong>siz</strong> bo'ling.
+        </p>
+        <button class="btn-primary" onclick="startQuiz()">
+          <span>→ Boshlash</span>
+        </button>
+      </section>
+
+      <!-- QUESTION -->
+      <section class="screen" id="screen-question">
+        <div class="q-meta">
+          <span id="q-cat" class="cat"></span>
+          <span id="q-count"></span>
+        </div>
+        <div class="q-number" id="q-num">01</div>
+        <h2 class="q-text" id="q-text"></h2>
+        <div class="options" id="options"></div>
+        <div class="next-wrap">
+          <button
+            class="btn-primary"
+            id="btn-next"
+            style="display: none"
+            onclick="nextQuestion()"
+          >
+            <span id="next-label">Keyingisi →</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- RESULT -->
+      <section class="screen" id="screen-result">
+        <div class="result-tag">// Natija — Developer Tipi</div>
+        <span class="result-emoji" id="r-emoji"></span>
+        <h2 class="result-type" id="r-type"></h2>
+        <p class="result-desc" id="r-desc"></p>
+        <div class="result-traits" id="r-traits"></div>
+        <div class="result-score">
+          To'g'ri javoblar: <span id="r-score"></span>/10
+        </div>
+        <div class="divider"></div>
+        <button class="btn-primary" onclick="restart()">
+          <span>↺ Qaytadan</span>
+        </button>
+        <button class="btn-secondary" onclick="share()">
+          ⤴ Natijani ulashish
+        </button>
+      </section>
+    </div>
+    <!-- Linking JS File -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
